@@ -1,0 +1,112 @@
+[server]
+enableStaticServing = true
+
+# Self-hosted editorial typography (offline-safe)
+[[theme.fontFaces]]
+family = "Instrument Serif"
+url = "app/static/fonts/InstrumentSerif-Regular-latin.woff2"
+weight = "400"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Instrument Serif"
+url = "app/static/fonts/InstrumentSerif-Regular-latin-ext.woff2"
+weight = "400"
+style = "normal"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+[[theme.fontFaces]]
+family = "Instrument Serif"
+url = "app/static/fonts/InstrumentSerif-Italic-latin.woff2"
+weight = "400"
+style = "italic"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-Variable-latin.woff2"
+weight = "400 700"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-Variable-latin-ext.woff2"
+weight = "400 700"
+style = "normal"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+[[theme.fontFaces]]
+family = "JetBrains Mono"
+url = "app/static/fonts/JetBrainsMono-Variable-latin.woff2"
+weight = "400 700"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[theme]
+base = "light"
+primaryColor = "#B3122B"
+backgroundColor = "#F3EEEA"
+secondaryBackgroundColor = "#E8E0DC"
+textColor = "#1E1315"
+linkColor = "#B3122B"
+linkUnderline = true
+borderColor = "#D9CFCB"
+codeBackgroundColor = "#E8E0DC"
+codeTextColor = "#1E1315"
+
+redColor = "#B3122B"
+orangeColor = "#B45309"
+yellowColor = "#A16207"
+greenColor = "#3F6212"
+blueColor = "#1E1315"
+violetColor = "#6D5E60"
+grayColor = "#8C7B7D"
+
+dataframeBorderColor = "#D9CFCB"
+dataframeHeaderBackgroundColor = "#E8E0DC"
+dataframeHeaderTextColor = "#1E1315"
+
+chartCategoricalColors = [
+    "#1E1315",
+    "#B3122B",
+    "#8C7B7D",
+    "#5A4C4E",
+    "#B8A3A5",
+    "#4D3F42",
+    "#CDB8BA",
+]
+
+font = "'Inter', 'Helvetica Neue', Arial, sans-serif"
+headingFont = "'Instrument Serif', Georgia, serif"
+codeFont = "'JetBrains Mono', monospace"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "13px"
+codeFontWeight = 400
+headingFontSizes = ["42px", "30px", "22px", "18px", "15px", "13px"]
+headingFontWeights = [400, 400, 400, 400, 500, 500]
+metricValueFontSize = "2.25rem"
+metricValueFontWeight = 400
+
+baseRadius = "none"
+buttonRadius = "none"
+showWidgetBorder = true
+showSidebarBorder = false
+paddingTop = "1rem"
+paddingBottom = "3rem"
+
+[theme.sidebar]
+backgroundColor = "#170C0E"
+secondaryBackgroundColor = "#241618"
+codeBackgroundColor = "#241618"
+textColor = "#F3EEEA"
+codeTextColor = "#F3EEEA"
+borderColor = "#3B282B"
+primaryColor = "#B3122B"
+linkColor = "#E0384F"
+headingFont = "'Instrument Serif', Georgia, serif"
+headingFontWeights = [400, 400, 400, 400, 500, 500]
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
